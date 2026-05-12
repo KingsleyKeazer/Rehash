@@ -1,0 +1,69 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/processess_navigation_graph"
+    app:startDestination="@id/empty_processes_nested">
+    <fragment
+        android:id="@+id/empty_processes_nested"
+        android:name="com.example.rehash.Fragments.ProcessesFragmentsNested.EmptyNested.EmptyProcessesNested"
+        android:label="fragment_empty_processes_nested"
+        tools:layout="@layout/fragment_empty_processes_nested" >
+        <action
+            android:id="@+id/action_empty_processes_nested_to_initializerNested"
+            app:destination="@id/initializerNested"
+            app:popUpToSaveState="true"
+            app:restoreState="true"/>
+        <action
+            android:id="@+id/action_empty_processes_nested_to_encodeTxtNested"
+            app:destination="@id/encodeTxtNested"
+            app:popUpToSaveState="true"
+            app:restoreState="true"/>
+        <action
+            android:id="@+id/action_empty_processes_nested_to_encodeImgNested"
+            app:destination="@id/encodeImgNested"
+            app:popUpToSaveState="true"
+            app:restoreState="true"/>
+        <action
+            android:id="@+id/action_empty_processes_nested_to_decodeNested"
+            app:destination="@id/decodeNested"
+            app:popUpToSaveState="true"
+            app:restoreState="true"/>
+    </fragment>
+    <fragment
+        android:id="@+id/initializerNested"
+        android:name="com.example.rehash.Fragments.ProcessesFragmentsNested.InitializerNested.InitializerNested"
+        android:label="fragment_initializer_nested"
+        tools:layout="@layout/fragment_initializer_nested" >
+        <action
+            android:id="@+id/action_initializerNested_to_decodeNested"
+            app:destination="@id/decodeNested"
+            app:popUpToSaveState="true"
+            app:restoreState="true"/>
+        <action
+            android:id="@+id/action_initializerNested_to_encodeImgNested"
+            app:destination="@id/encodeImgNested"
+            app:popUpToSaveState="true"
+            app:restoreState="true"/>
+        <action
+            android:id="@+id/action_initializerNested_to_encodeTxtNested"
+            app:destination="@id/encodeTxtNested"
+            app:popUpToSaveState="true"
+            app:restoreState="true"/>
+    </fragment>
+    <fragment
+        android:id="@+id/decodeNested"
+        android:name="com.example.rehash.Fragments.ProcessesFragmentsNested.DecodeNested.DecodeNested"
+        android:label="fragment_decode_nested"
+        tools:layout="@layout/fragment_decode_nested" />
+    <fragment
+        android:id="@+id/encodeImgNested"
+        android:name="com.example.rehash.Fragments.ProcessesFragmentsNested.EncodeNested.EncodeImg.encodeImgNested"
+        android:label="fragment_encode_img_nested"
+        tools:layout="@layout/fragment_encode_img_nested" />
+    <fragment
+        android:id="@+id/encodeTxtNested"
+        android:name="com.example.rehash.Fragments.ProcessesFragmentsNested.EncodeNested.EncodeTxt.encodeTxtNested"
+        android:label="fragment_encode_txt_nested"
+        tools:layout="@layout/fragment_encode_txt_nested" />
+</navigation>
